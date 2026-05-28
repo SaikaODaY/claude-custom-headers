@@ -1,0 +1,106 @@
+#claude-custom-headers-settings {
+    padding: 8px 0;
+}
+
+#claude-custom-headers-settings .headers-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+}
+
+#claude-custom-headers-settings .headers-table th {
+    text-align: left;
+    padding: 4px 6px;
+    color: var(--SmartThemeBodyColor, #ccc);
+    opacity: 0.7;
+    font-weight: 600;
+    font-size: 0.85em;
+    border-bottom: 1px solid var(--SmartThemeBorderColor, rgba(255,255,255,0.1));
+}
+
+#claude-custom-headers-settings .headers-table td {
+    padding: 4px 4px;
+    vertical-align: middle;
+}
+
+#claude-custom-headers-settings .header-key-input,
+#claude-custom-headers-settings .header-value-input {
+    width: 100%;
+    background: var(--SmartThemeInputBG, rgba(0,0,0,0.3));
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255,255,255,0.15));
+    border-radius: 4px;
+    color: var(--SmartThemeBodyColor, #eee);
+    padding: 4px 7px;
+    font-size: 0.9em;
+    font-family: monospace;
+    box-sizing: border-box;
+}
+
+#claude-custom-headers-settings .header-key-input:focus,
+#claude-custom-headers-settings .header-value-input:focus {
+    outline: none;
+    border-color: var(--SmartThemeQuoteColor, #7b8cde);
+}
+
+#claude-custom-headers-settings .header-delete-btn {
+    background: none;
+    border: none;
+    color: var(--SmartThemeBodyColor, #ccc);
+    opacity: 0.5;
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 1em;
+    transition: opacity 0.15s, color 0.15s;
+    white-space: nowrap;
+}
+
+#claude-custom-headers-settings .header-delete-btn:hover {
+    opacity: 1;
+    color: #e06060;
+}
+
+#claude-custom-headers-settings .add-header-btn {
+    margin-top: 4px;
+    padding: 5px 14px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    cursor: pointer;
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255,255,255,0.2));
+    background: var(--SmartThemeInputBG, rgba(255,255,255,0.06));
+    color: var(--SmartThemeBodyColor, #eee);
+    transition: background 0.15s;
+}
+
+#claude-custom-headers-settings .add-header-btn:hover {
+    background: var(--SmartThemeHoverBG, rgba(255,255,255,0.12));
+}
+
+#claude-custom-headers-settings .headers-hint {
+    font-size: 0.8em;
+    opacity: 0.55;
+    margin-top: 6px;
+    line-height: 1.4;
+}
+
+#claude-custom-headers-settings .headers-empty {
+    text-align: center;
+    opacity: 0.4;
+    font-size: 0.85em;
+    padding: 10px 0 4px;
+    font-style: italic;
+}
+
+#claude-custom-headers-settings .status-badge {
+    display: inline-block;
+    font-size: 0.75em;
+    padding: 1px 7px;
+    border-radius: 10px;
+    margin-left: 8px;
+    vertical-align: middle;
+    font-weight: 600;
+    background: rgba(100,200,100,0.15);
+    color: #7ecb7e;
+    border: 1px solid rgba(100,200,100,0.3);
+}
